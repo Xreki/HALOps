@@ -1,0 +1,93 @@
+# MLA
+
+```{eval-rst}
+.. currentmodule:: halops
+
+.. autosummary::
+   :nosignatures:
+
+   decode_pair_mla
+   mla_attention
+   mla_attention_plan
+   mla_output_proj
+   mla_workspace
+   prefill_pair_mla
+   vha_postmix_quant
+```
+
+```{rst-class} api-entry
+```
+
+## decode_pair_mla
+
+```{eval-rst}
+.. currentmodule:: halops
+
+.. autofunction:: decode_pair_mla
+```
+
+```{rst-class} api-entry
+```
+
+## mla_attention
+
+```{eval-rst}
+.. currentmodule:: halops
+
+.. autofunction:: mla_attention
+```
+
+```{rst-class} api-entry
+```
+
+## mla_attention_plan
+
+```{eval-rst}
+.. currentmodule:: halops
+
+.. autofunction:: mla_attention_plan
+```
+
+```{rst-class} api-entry
+```
+
+## mla_output_proj
+
+```{eval-rst}
+.. currentmodule:: halops
+
+.. autofunction:: mla_output_proj
+```
+
+```{rst-class} api-entry
+```
+
+## mla_workspace
+
+```{eval-rst}
+.. currentmodule:: halops
+
+.. autofunction:: mla_workspace
+```
+
+```{rst-class} api-entry
+```
+
+## prefill_pair_mla
+
+```{eval-rst}
+.. currentmodule:: halops
+
+.. autofunction:: prefill_pair_mla
+```
+
+```{rst-class} api-entry
+```
+
+## vha_postmix_quant
+
+```{eval-rst}
+.. currentmodule:: halops
+
+.. autofunction:: vha_postmix_quant
+```
